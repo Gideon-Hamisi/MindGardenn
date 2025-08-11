@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Authentic Journal",
+    "slug": "authentic-journal",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "assetBundlePatterns": ["**/*"],
+    "plugins": ["expo-router"]
+  }
+}

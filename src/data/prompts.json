@@ -1,0 +1,41 @@
+[
+  { "slug": "mate_yes_no", "title": "Where did I say yes but meant no?", "body": "Recall a moment today you agreed against your truth. What boundary can you honor next time?", "domain": "boundaries" },
+  { "slug": "mate_need_underneath", "title": "What need was underneath this feeling?", "body": "Name one core need (rest, safety, connection, autonomy, play) that was unmet.", "domain": "needs" },
+  { "slug": "mate_body_voice", "title": "What is my body saying?", "body": "Scan head to toe. Where is the strongest sensation? Describe it with texture, temperature, and movement.", "domain": "somatic" },
+  { "slug": "mate_authenticity_trade", "title": "Where did I trade authenticity for attachment?", "body": "Notice the cost. How might you repair toward yourself?", "domain": "boundaries" },
+  { "slug": "mate_compassionate_inquiry", "title": "If this feeling could speak, what would it ask for?", "body": "Write the first response without censoring.", "domain": "needs" },
+
+  { "slug": "jung_shadow_projection", "title": "What irritated me—what might I be projecting?", "body": "Name a trait in others that hooks you. Where does it live in you?", "domain": "shadow" },
+  { "slug": "jung_active_imagination", "title": "Give the feeling a voice", "body": "Write a short dialogue with the feeling. Ask what it protects and what it wants.", "domain": "shadow" },
+  { "slug": "jung_symbol_from_day", "title": "Image of the day", "body": "Choose one striking image or symbol from today. Free associate for 60 seconds.", "domain": "dreams" },
+  { "slug": "jung_dream_log", "title": "Dream snippet", "body": "Record a fragment from a dream. Note emotions and personal associations.", "domain": "dreams" },
+  { "slug": "jung_archetype_card", "title": "Archetype resonance", "body": "Do any archetypes feel present (Caregiver, Warrior, Seeker, Trickster, Sage)? What quality do you need now?", "domain": "shadow" },
+
+  { "slug": "somatic_3x_breath", "title": "3 breaths, 3 places", "body": "Name 3 places in your body you feel sensation. Take 3 slow breaths into each.", "domain": "somatic" },
+  { "slug": "somatic_after_social", "title": "After social check-in", "body": "How do you feel after social contact? What support helps you land?", "domain": "somatic" },
+  { "slug": "somatic_tension_map", "title": "Tension map", "body": "Mark tension on a 0–100 scale in jaw, chest, belly, shoulders. What helps a 10% release?", "domain": "somatic" },
+
+  { "slug": "boundaries_small_no", "title": "One small no", "body": "Identify one small request you can decline kindly this week.", "domain": "boundaries" },
+  { "slug": "boundaries_leave_on_time", "title": "Leave on time", "body": "Pick one day to leave on time. How will you support yourself to do it?", "domain": "boundaries" },
+  { "slug": "boundaries_phone_park", "title": "Park the phone", "body": "Create a phone-free 30 minutes. What do you notice?", "domain": "boundaries" },
+
+  { "slug": "needs_rest", "title": "Rest budget", "body": "What would 10% more rest look like this week?", "domain": "needs" },
+  { "slug": "needs_connection", "title": "Connection bid", "body": "Who could you text or call for authentic connection?", "domain": "needs" },
+  { "slug": "needs_autonomy", "title": "Autonomy moment", "body": "Choose one thing today purely because you want to.", "domain": "needs" },
+
+  { "slug": "reflection_gratitude", "title": "Gratitude (1 specific)", "body": "Name one tiny, concrete thing you appreciated today.", "domain": "somatic" },
+  { "slug": "reflection_boundary_slip", "title": "Boundary slip repair", "body": "Where did you override yourself? Draft a one-sentence repair you could offer.", "domain": "boundaries" },
+  { "slug": "reflection_compassion", "title": "Self-compassion line", "body": "Write one kind sentence to yourself as you would to a friend.", "domain": "needs" },
+
+  { "slug": "shadow_envy", "title": "Envy as teacher", "body": "Whose life sparked envy? What value or unlived desire does it reveal?", "domain": "shadow" },
+  { "slug": "shadow_irritation", "title": "Irritation mirror", "body": "What trait in others keeps irritating you? Where might it live in you in small ways?", "domain": "shadow" },
+
+  { "slug": "dream_threshold", "title": "Threshold symbol", "body": "Was there a door, bridge, or path in your dreams? What transition might it reflect?", "domain": "dreams" },
+  { "slug": "dream_water", "title": "Water image", "body": "If water appeared, what mood did it carry? Stagnant, flowing, stormy?", "domain": "dreams" },
+
+  { "slug": "maté_needs_alt", "title": "Another way to meet the need", "body": "What is one compassionate way to meet your need without self-betrayal?", "domain": "needs" },
+  { "slug": "mate_body_boundary", "title": "Body boundary signal", "body": "Recall a moment your body signaled no. How did you respond?", "domain": "somatic" },
+
+  { "slug": "values_signature", "title": "Signature values", "body": "List 3 values you want to honor this week. Name one action for each.", "domain": "boundaries" },
+  { "slug": "closing_checkin", "title": "Closing check-in", "body": "What do you want to remember from today? What is one tiny action for tomorrow?", "domain": "needs" }
+]
